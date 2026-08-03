@@ -1,0 +1,201 @@
+authors:
+- name: Floriane
+  roles:
+  - transcriber
+  - project-manager
+  - quality-control
+  surname: Goy
+characters:
+  members:
+  - i
+  - e
+  - u
+  - t
+  - a
+  - n
+  - r
+  - o
+  - m
+  - ſ
+  - c
+  - d
+  - s
+  - l
+  - p
+  - ','
+  - .
+  - b
+  - q
+  - h
+  - f
+  - g
+  - æ
+  - '&'
+  - ̃
+  - ¬
+  - v
+  - ̀
+  - x
+  - E
+  - I
+  - D
+  - ':'
+  - P
+  - A
+  - C
+  - S
+  - T
+  - N
+  - j
+  - 
+  - ́
+  - M
+  - V
+  - '1'
+  - Q
+  - H
+  - '2'
+  - y
+  - α
+  - O
+  - ι
+  - R
+  - œ
+  - ο
+  - '3'
+  - ̨
+  - L
+  - '4'
+  - )
+  - ε
+  - '5'
+  - ß
+  - ν
+  - τ
+  - ̂
+  - ρ
+  - σ
+  - '6'
+  - G
+  - '?'
+  - ς
+  - '7'
+  - ̓
+  - '9'
+  - '8'
+  - B
+  - υ
+  - μ
+  - '!'
+  - F
+  - λ
+  - (
+  - '0'
+  - π
+  - κ
+  - ;
+  - η
+  - ω
+  - γ
+  - z
+  - ᛘ
+  - ͂
+  - ¶
+  - ꝙ
+  - δ
+  - θ
+  - φ
+  - „
+  - 
+  - ̧
+  - χ
+  - "'"
+  - ̈
+  - Α
+  - ꝓ
+  - '*'
+  - £
+  - ’
+  - »
+  - ꝰ
+  - X
+  - ']'
+  - ꝗ
+  - ꝵ
+  - '-'
+  - β
+  - ξ
+  - ‟
+  - Æ
+  - J
+  - ̔
+  - '|'
+  - Κ
+  - ꝑ
+  - ζ
+  - Z
+  - Ε
+  - Β
+  - Μ
+  - U
+  - k
+  - ͅ
+  - Π
+  - ʹ
+  - Τ
+  - ·
+  - '}'
+  - ɇ
+  - '"'
+  - K
+  - Y
+  - /
+  - '{'
+  - Σ
+  - 
+  - w
+  - Ν
+  - ͦ
+  - ꝶ
+  - –
+  - ל
+  - ᚠ
+  - †
+  - ¨
+  - đ
+  - Δ
+  - ⁋
+  - Φ
+  mode: NFD
+description: Data for data for Paul’s exegesis.
+format: Alto-XML
+hands:
+  count: '1'
+  precision: exact
+language:
+- lat
+license:
+- name: CC-BY 4.0
+  url: https://creativecommons.org/licenses/by/4.0/
+production-software: eScriptorium + Kraken
+project-name: L'exegese Paulinienne
+project-website: https://16thexegesisdh.github.io/ReformingPaul/
+schema: https://htr-united.github.io/schema/2022-04-15/schema.json
+script:
+- iso: Latn
+script-type: only-typed
+time:
+  notAfter: '1400'
+  notBefore: '1600'
+title: Corpus-A
+transcription-guidelines: Our data follow SegmOnto segmentation standards (https://segmonto.github.io).
+url: https://github.com/16thExegesisDH/HTR-Corpus-B
+volume:
+- count: 1912155
+  metric: characters
+- count: 1066
+  metric: files
+- count: 43531
+  metric: lines
+- count: 7262
+  metric: regions
